@@ -6,3 +6,4 @@ git+https://github.com/noaa-ocs-hydrography/drivers.git#egg=hstb.drivers
 git+https://github.com/noaa-ocs-hydrography/shared.git#egg=hstb.shared
 git+https://github.com/noaa-ocs-hydrography/vyperdatum.git#egg=vyperdatum
 git+https://github.com/noaa-ocs-hydrography/bathygrid.git#egg=bathygrid
+docutils>=0.23.1 # not directly required, pinned by Snyk to avoid a vulnerability
